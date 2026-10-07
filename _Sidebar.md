@@ -9,9 +9,8 @@
 * [[Azure]]
 * [[DSA]]
 * [[System Design]]
+* [[git]]
 
 ### Hobbies
 * [[Mobile Photography]]
 * [[Finance]]
-
-
