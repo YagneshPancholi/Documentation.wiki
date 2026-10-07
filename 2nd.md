@@ -1,9 +1,0 @@
-Personal
-Altera
-Backend
-Frontend
-SQL
-Photography
-Money
-AI
-Other
