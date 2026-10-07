@@ -1,9 +1,5 @@
-# 💻 Work Dashboard & Knowledge Base
+# 💻 Work Dashboard & Knowledge Base for **[Yagnesh Pancholi](https://github.com/YagneshPancholi)**
 
-## 📌 Quick Access
-* [[Logs]] — Track day-to-day progress and notes.
-* [[Cheat Sheets]] — Quick commands, syntax, and configurations.
-* [[Troubleshooting]] — Fixes for annoying errors and bugs.
-* [[Active Projects]] — Notes on what you are currently building.
+## What exactly this for?
 
-
+### This documentation repository is mainly to Document Life journey, learning new skills, topics, ideas, technology. 
