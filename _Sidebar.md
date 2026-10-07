@@ -1,11 +1,17 @@
 ### Getting Started
 * [[Home]]
-* [[Installation Guide]]
 
-### Documentation
-* [[Architecture Flow]]
-* [[API Reference]]
-* [[Deployment Procedure]]
+### Technology
+* [[SQL]]
+* [[C#]]
+* [[.NET]]
+* [[Angular]]
+* [[Azure]]
+* [[DSA]]
+* [[System Design]]
 
-### Support
-* [Submit an Issue](https://github.com)
+### Hobbies
+* [[Mobile Photography]]
+* [[Finance]]
+
+
