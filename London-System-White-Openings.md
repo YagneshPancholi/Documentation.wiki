@@ -3,10 +3,14 @@
 * kf3 
 * e3  
 * Major focus is to control e4 and e5 squares 
-* whenever black plays c5 just play c3 
-* If black plays kings Indian via g6 and bg7 always play kc3 and attach on right side with queen 
+* Whenever black plays c5 just play c3 or kc3 and then kb5 attacking kc7
+* If black plays kings Indian via g6 and bg7 always play kc3 and attach on right side with queen or center line with both pawns 
+* When black plays Queen to Qb6, for this case we need to delay our right knight, and instead play left knight kd2, and play queen correctly and if possible, trade queens
+* If black bishop plays bd6, you can play your knight to ke5 or back down your black square bishop 
+* Sometimes just do nothing and if they trade bishop then put your knight on ke5 
+* After some time, if black has castle king side, you can think of some sacrifice of bishop attack by queen next 
+* If black plays some unusual steps, you can play c4 pawn 
 
 <img width="668" height="641" alt="image" src="https://github.com/user-attachments/assets/24e75a70-6393-4a02-97d1-0f69360e1acd" />
 
 
-<img width="734" height="727" alt="image" src="https://github.com/user-attachments/assets/d6c0df48-1b4f-4145-91f6-b33d9c05276d" />
