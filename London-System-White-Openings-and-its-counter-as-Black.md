@@ -1,3 +1,4 @@
+## White 
 * d4 
 * bf4 
 * kf3 
@@ -10,6 +11,11 @@
 * Sometimes just do nothing and if they trade bishop then put your knight on ke5 
 * After some time, if black has castle king side, you can think of some sacrifice of bishop attack by queen next 
 * If black plays some unusual steps, you can play c4 pawn 
+
+## Black
+
+* Play as Kings Indian via kf6, d6, bf7 and so on 
+* We can play c5 too like start as black with d5 and then c5 and then e5 and gain central control
 
 <img width="668" height="641" alt="image" src="https://github.com/user-attachments/assets/24e75a70-6393-4a02-97d1-0f69360e1acd" />
 
