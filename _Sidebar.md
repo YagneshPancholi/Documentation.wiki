@@ -20,3 +20,4 @@
 
 ### Chess
 * [[London System White Openings]]
+* [[General advice for chess]]
