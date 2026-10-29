@@ -1,4 +1,9 @@
 ## White 
+
+### Theory 
+* Same setup of pawns again and again d4, c3,e3
+* If Black plays to attack your knight on e5, and already black has castled on king side just attack h7 pawn with knight and sacrifice it and then attack with Queen
+
 * d4 
 * bf4 
 * kf3 
