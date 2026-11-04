@@ -3,7 +3,8 @@
 
 ### Technology
 * [[SQL]]
-* [[C#]]
+* [[C#]] 
+* [[C++]]
 * [[.NET]]
 * [[Angular]]
 * [[Azure]]
