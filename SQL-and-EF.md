@@ -40,6 +40,28 @@ foreach (var patient in patients)
 var patients = await _context.Patients
     .Include(patient => patient.Observations)
     .ToListAsync();
+
+
+## SQL - Types of Indexes 
+
+* Clustered - Determines the physical order of table rows; one per table, usually on the primary key. 
+* Non-clustered - A separate structure that points to table rows.
+* Filtered - An index on a subset of rows, such as WHERE IsDeleted = 0.
+* Covering - An index that contains all columns needed by a query, potentially using INCLUDE to avoid key lookups. 
+
+## SQL - JOIN Types Summary 
+
+* INNER JOIN - Returns only matching rows from both sides.
+* LEFT JOIN - Returns all rows from the left and matching rows from the right; right-side columns are NULL when there is no match.
+* RIGHT JOIN - Returns all rows from the right and matching rows from the left; left-side columns are NULL when there is no match.
+* FULL OUTER JOIN - Returns all rows from both sides, with NULL for missing matches.
+* CROSS JOIN - Returns every combination of rows from both sides.
+* CROSS APPLY - Evaluates the right-side table expression for each left row and excludes left rows with no result.
+* OUTER APPLY - Evaluates the right-side table expression for each left row and retains left rows with no result, using NULL for right-side columns.
+
+
+
+
 	 
 	 
 	 
